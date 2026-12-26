@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6857e8">
+    <title>ALIFBE KIDS — O‘qishni o‘rganamiz!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌈 ALIFBE KIDS</div>
+    <div class="score">⭐ <span id="stars">0</span></div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div>
+            <span class="tag">BILIMLAR OLAMIGA XUSH KELIBSAN!</span>
+            <h1>O‘qi, o‘rgan va<br><span>yulduz yig‘!</span></h1>
+            <p>Harflarni o‘rganamiz, so‘zlarni bo‘g‘inlab o‘qiymiz!</p>
+            <div class="progress-info">
+                <span>Bajarilgan mashqlar</span>
+                <b id="progressText">0 / 10</b>
+            </div>
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+        </div>
+        <div class="hero-image">📚🎈</div>
+    </section>
+
+    <section class="alphabet-section">
+        <div class="section-title">
+            <h2>🔤 Alifbo</h2>
+            <p>Harflarni bosib, ovozini eshit!</p>
+        </div>
+        <div id="alphabet" class="alphabet"></div>
+    </section>
+
+    <section class="reading-section">
+        <div class="section-title">
+            <h2>📖 O‘qish mashqlari</h2>
+            <p>So‘zlarni bo‘g‘inlab o‘qi!</p>
+        </div>
+
+        <div class="reading-card">
+
+            <div class="word-area">
+                <div class="lesson-number" id="lessonNumber">
+                    1-MASHQ
+                </div>
+
+                <div id="wordEmoji" class="word-emoji">👩</div>
+
+                <h2 id="word">ONA</h2>
+
+                <p id="hint">Mehribon inson — ona.</p>
+
+                <div id="syllables" class="syllables"></div>
+
+                <button id="listenBtn" class="listen-btn">
+                    🔊 Bo‘g‘inlarni eshit
+                </button>
+            </div>
+
+            <div class="practice-area">
+
+                <div class="instruction">
+                    <span>🎤</span>
+                    <div>
+                        <h3>Endi sen o‘qi!</h3>
+                        <p>So‘zni ovoz chiqarib ayt.</p>
+                    </div>
+                </div>
+
+                <button id="micBtn" class="mic-btn">
+                    🎙️ Mikrofonni bosib o‘qi
+                </button>
+
+                <p id="status" aria-live="polite">
+                    Tayyor bo‘lsang, boshlaymiz!
+                </p>
+
+                <div class="separator">YOKI</div>
+
+                <label for="answer">So‘zni yozib tekshir:</label>
+
+                <div class="answer-box">
+                    <input
+                        type="text"
+                        id="answer"
+                        placeholder="Masalan: ONA"
+                        autocomplete="off"
+                    >
+                    <button id="checkBtn">Tekshir</button>
+                </div>
+
+                <p class="small-note">
+                    Mikrofon ishlamasa, so‘zni yozib tekshirishing mumkin.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn" disabled>← Oldingi</button>
+            <span id="counter">1 / 10</span>
+            <button id="nextBtn">Keyingi →</button>
+        </div>
+    </section>
+
+    <section class="motivation">
+        💛 Har bir harakat — katta yutuq!
+        <span>✨</span>
+    </section>
+
+</main>
+
+<footer>
+    ALIFBE KIDS © 2026 | Kichik qadamlar — katta bilimlar!
+</footer>
+
+<!-- G‘ALABA OYNASI -->
+<div id="successModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+        <div class="trophy">🏆</div>
+        <h1>BARAKALLA!</h1>
+        <p id="successText">Sen juda yaxshi o‘qiding!</p>
+        <div class="reward">⭐ 🌟 ⭐</div>
+        <button id="continueBtn">Davom etamiz! 🚀</button>
+    </div>
+</div>
+
+<div id="confetti"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
